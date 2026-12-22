@@ -1,6 +1,6 @@
 # Aesurus Limited website
 
-The company website for Aesurus Limited: AI automation, software development, cybersecurity and AESURUS OS.
+The company website for Aesurus Limited: AI automation, software development, cybersecurity and Dorisla OS.
 
 It's a static site with no build step and no dependencies.
 
@@ -8,10 +8,16 @@ It's a static site with no build step and no dependencies.
 | --- | --- |
 | Home | `index.html` |
 | Services | `services.html` |
-| AESURUS OS | `aesurus-os.html` |
+| Dorisla OS | `dorisla-os.html` |
 | Contact | `contact.html` |
 
-Shared files are in `assets/`: `styles.css`, `main.js`, images (`img/`), OS icons (`icons/`) and fonts (`fonts/`: Lexend and Michroma, under the SIL Open Font License).
+Shared files are in `assets/`: `styles.css`, `main.js`, company images (`img/`), Dorisla OS screenshots, logo and app icons (`dorisla/`) and fonts (`fonts/`: Lexend, Michroma and Inter, under the SIL Open Font License).
+
+The company pages use the AESURUS look (Lexend, AESURUS blue). The Dorisla OS page uses the Dorisla look (Inter, indigo, cyan, violet and coral): `<body class="dorisla">`, styled at the end of `styles.css`.
+
+`aesurus-os.html` only redirects to `dorisla-os.html`, so old links keep working.
+
+The Dorisla screenshots come from the OS's automated tests (`tests/out/` in the aesurus-os repository). Replace them from there when the OS changes.
 
 Every page repeats the same header and footer. If you edit them, change all four pages.
 

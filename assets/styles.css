@@ -465,3 +465,91 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--b
 .shot:hover .frame { transform: translateY(-3px); }
 .shot figcaption { margin-top: 12px; padding-left: 4px; }
 .shot figcaption b { color: var(--text); font-weight: 500; }
+
+/* ------------------------------------------------------------------
+   Dorisla OS theme. Used by dorisla-os.html (body.dorisla) and by the
+   Dorisla panel on the home page (.dorisla-zone). Colours come from the
+   Dorisla product spec: shell #0B0D12, cyan #22D3EE, blue #3B82F6,
+   violet #6D4AFF, primary indigo #4F46E5, coral #FF5A4E. Font: Inter.
+   ------------------------------------------------------------------ */
+@font-face { font-family: "Inter"; src: url("fonts/Inter-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("fonts/Inter-Medium.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("fonts/Inter-SemiBold.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("fonts/Inter-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+
+.dorisla, .dorisla-zone {
+  --d-cyan: #22d3ee; --d-blue: #3b82f6; --d-violet: #6d4aff; --d-indigo: #4f46e5; --d-coral: #ff5a4e;
+  --blue: #4f46e5; --blue-hi: #8b8cf8;
+  --grad: linear-gradient(120deg, #22d3ee 0%, #3b82f6 38%, #6d4aff 78%, #9b7bff 100%);
+}
+body.dorisla {
+  --bg: #0b0d12; --bg-2: #11141b;
+  --muted: #9aa1b2; --dim: #636a7a;
+  --font: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-weight: 400; letter-spacing: -0.006em;
+}
+body.dorisla h1, body.dorisla h2 { letter-spacing: -0.04em; font-weight: 700; }
+body.dorisla h3 { font-weight: 600; }
+.dorisla ::selection { background: rgba(79, 70, 229, 0.55); }
+.dorisla .kicker, .dorisla-zone .kicker { color: var(--d-cyan); }
+.dorisla .kicker::before, .dorisla-zone .kicker::before { background: var(--d-coral); box-shadow: 0 0 12px var(--d-coral); border-radius: 50%; }
+
+.dorisla .glow-a { background: radial-gradient(closest-side, #4f46e5, transparent); opacity: .6; }
+.dorisla .glow-b { background: radial-gradient(closest-side, #6d4aff, transparent); }
+.dorisla .glow-c { background: radial-gradient(closest-side, #22d3ee, transparent); opacity: .22; }
+.dorisla .glow-d { width: 260px; height: 220px; left: 62%; top: 160px; background: radial-gradient(closest-side, #ff5a4e, transparent); opacity: .16; }
+
+.dorisla .btn-primary, .dorisla-zone .btn-primary {
+  background: linear-gradient(180deg, #635bff, #4f46e5);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.25), 0 8px 30px rgba(79,70,229,.4);
+}
+.dorisla .btn-primary:hover { box-shadow: inset 0 1px 0 rgba(255,255,255,.3), 0 10px 40px rgba(79,70,229,.6); }
+.dorisla .pill b { background: var(--d-coral); }
+.dorisla .pill:hover { border-color: rgba(139,140,248,.6); }
+.dorisla .frame, .dorisla-zone .frame { box-shadow: 0 40px 120px rgba(79,70,229,.32), 0 0 0 1px rgba(255,255,255,.06); }
+.dorisla .hero-shot::before { background: radial-gradient(closest-side, rgba(79,70,229,.5), transparent); }
+.dorisla .card::before { background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 0%), rgba(79,70,229,.18), transparent 60%); }
+.dorisla .icon {
+  background: linear-gradient(180deg, rgba(99,91,255,.24), rgba(79,70,229,.08));
+  border-color: rgba(139,140,248,.38); box-shadow: 0 0 24px rgba(79,70,229,.22);
+}
+.dorisla .icon svg { stroke: #dcdcff; }
+.dorisla .icon.cyan { background: linear-gradient(180deg, rgba(34,211,238,.22), rgba(34,211,238,.06)); border-color: rgba(34,211,238,.38); box-shadow: 0 0 24px rgba(34,211,238,.16); }
+.dorisla .icon.cyan svg { stroke: #cff6fd; }
+.dorisla .icon.coral { background: linear-gradient(180deg, rgba(255,90,78,.22), rgba(255,90,78,.06)); border-color: rgba(255,90,78,.4); box-shadow: 0 0 24px rgba(255,90,78,.16); }
+.dorisla .icon.coral svg { stroke: #ffe1de; }
+.dorisla .tab[aria-selected="true"] { border-color: rgba(139,140,248,.45); }
+.dorisla .status.next { border-color: rgba(255,90,78,.5); color: #ffd9d5; background: rgba(255,90,78,.14); }
+.dorisla .status.done { border-color: rgba(22,163,106,.5); color: #c9f2df; background: rgba(22,163,106,.14); }
+.dorisla .when { color: var(--d-cyan); }
+.dorisla .checks li::before, .dorisla-zone .checks li::before {
+  background-color: rgba(79,70,229,.2); border-color: rgba(139,140,248,.45);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2322d3ee' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E");
+}
+.dorisla .cta { border-color: rgba(139,140,248,.3);
+  background: radial-gradient(70% 110% at 50% 0%, rgba(79,70,229,.42), transparent 70%), radial-gradient(40% 60% at 85% 100%, rgba(255,90,78,.14), transparent 70%), #0d0f17; }
+.dorisla .shot .frame { box-shadow: 0 20px 60px rgba(79,70,229,.22), 0 0 0 1px rgba(255,255,255,.06); }
+
+/* Product lockup: mark + lowercase wordmark, as on the OS itself */
+.d-lockup { display: inline-flex; align-items: center; gap: 14px; }
+.d-lockup img { width: 64px; height: 64px; filter: drop-shadow(0 12px 34px rgba(79,70,229,.55)); }
+.d-lockup span { font-family: "Inter", var(--font); font-weight: 600; font-size: 2.6rem; letter-spacing: -0.045em; line-height: 1; }
+.d-lockup small { font-weight: 500; font-size: 0.8rem; letter-spacing: 0.02em; color: var(--muted); align-self: end; margin-bottom: 6px; }
+
+/* Shortcut keys */
+kbd { font-family: var(--font); font-size: 0.78rem; font-weight: 500; padding: 1px 7px; border-radius: 6px; border: 1px solid var(--line-2); border-bottom-width: 2px; background: rgba(255,255,255,.05); color: var(--text); white-space: nowrap; }
+
+/* "Built on" note under a card */
+.built-on { display: block; margin-top: 14px; font-size: 0.8rem; color: var(--dim); }
+
+/* Editions */
+.edition { display: flex; flex-direction: column; }
+.edition .tagline { color: var(--d-cyan); font-weight: 500; font-size: 0.9rem; margin-bottom: 10px; }
+.edition ul { margin: 6px 0 0; }
+.edition.featured { border-color: rgba(139,140,248,.4); background: linear-gradient(180deg, rgba(79,70,229,.14), rgba(255,255,255,.015)); }
+
+/* Dorisla panel on the (company-themed) home page */
+.dorisla-zone .d-badge { display: flex; align-items: center; gap: 10px; margin-bottom: 18px; }
+.dorisla-zone .d-badge img { width: 40px; height: 40px; filter: drop-shadow(0 8px 22px rgba(79,70,229,.55)); }
+.dorisla-zone .d-badge span { font-family: "Inter", var(--font); font-weight: 600; font-size: 1.5rem; letter-spacing: -0.04em; }
+.dorisla-zone .btn-light:hover { background: #fff; }
